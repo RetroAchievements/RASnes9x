@@ -5,6 +5,31 @@ This is the official source code repository for the Snes9x project.
 
 Please check the [Wiki](https://github.com/snes9xgit/snes9x/wiki) for additional information.
 
+## Building RASnes9x on Windows
+
+RetroAchievements support is only included in the `RA-Debug` and `RA-Release`
+configurations. The plain `Debug Unicode` and `Release Unicode` configurations
+correspond to vanilla Snes9x and do not include the RetroAchievements menu or
+integration.
+
+1. Clone the repository with its submodules:
+
+   ```
+   git clone --recursive https://github.com/RetroAchievements/RASnes9x.git
+   ```
+
+   If the repository was already cloned without submodules, initialize them
+   before building:
+
+   ```
+   git submodule update --init --recursive
+   ```
+
+2. Open `win32/snes9xw.sln` in Visual Studio.
+
+3. Select the `RA-Release` (or `RA-Debug`) configuration for the desired
+   platform, then build.
+
 ## Nightly builds
 
 Download nightly builds from continuous integration:
