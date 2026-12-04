@@ -3472,7 +3472,9 @@ int WINAPI WinMain(
 	InitSnes9x ();
 
 #ifdef RETROACHIEVEMENTS
-	RA_Init();
+	// If a ROM was passed on the command line, wait for login to finish before
+	// loading it so the game is registered with RetroAchievements immediately.
+	RA_Init(rom_filename != nullptr);
 #endif
 
 	if(GUI.FullScreen) {

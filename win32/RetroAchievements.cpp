@@ -126,7 +126,7 @@ static void ResetEmulator()
 
 static void LoadROM(const char* sFullPath) {}
 
-void RA_Init()
+void RA_Init(bool waitForLogin)
 {
 	// initialize the DLL
 	RA_Init(GUI.hWnd, RA_Snes9x, RASNES9X_VERSION);
@@ -137,7 +137,7 @@ void RA_Init()
 
 	// add a placeholder menu item and start the login process - menu will be updated when login completes
 	RebuildMenu();
-	RA_AttemptLogin(false);
+	RA_AttemptLogin(waitForLogin);
 
 	// ensure titlebar text matches expected format
 	RA_UpdateAppTitle("");

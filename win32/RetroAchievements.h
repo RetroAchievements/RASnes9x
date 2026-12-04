@@ -3,7 +3,7 @@
 
 #include "../RAInterface/RA_Interface.h"
 
-void RA_Init();
+void RA_Init(bool waitForLogin);
 void RA_OnLoadNewRom();
 void RA_ProcessInputs();
 void RA_ClampSpeed();
