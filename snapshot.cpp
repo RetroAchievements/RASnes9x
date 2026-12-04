@@ -1120,7 +1120,9 @@ bool8 S9xUnfreezeGame (const char *filename)
 	{
 		int	result;
 
+#ifdef RETROACHIEVEMENTS
 		s_bEmbeddedState = 0;
+#endif
 
 		result = S9xUnfreezeFromStream(stream);
 		S9xCloseSnapshotFile(stream);
